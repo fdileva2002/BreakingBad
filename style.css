@@ -1,0 +1,46 @@
+body {
+    background-color: #a3d6a7a1;; /* degradado negro gris oscuro */
+    color: #013501; /* texto claro para contraste */
+    font-family:'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    background-color: #a3d6a7a1; /* verde Breaking Bad suave */
+    color: #013501; /* texto claro */
+    padding: 10px;
+    font-family: 'Roboto Slab', serif;
+    text-align: center;
+}
+
+.imagenes {
+    width: 300px; 
+    height: auto;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+}
+
+.personajes{
+    font-size: 17px;
+    text-align: center;
+    font-weight: bolder;
+}
+
+#titulo{
+    font-size: 42px;
+}
+
+.video{
+    text-align: center;
+}
+
+.frames{
+   display: block;     
+   margin: 20px auto;
+}
+
+.formulario {
+    margin-left: 20px;
+}
